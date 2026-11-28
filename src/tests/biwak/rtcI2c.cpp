@@ -15,7 +15,7 @@
 
 
 #include <bringup/tests/biwak/rtcI2c.hpp>
-#include <biwak/i2c_rtc.h>
+#include <biwak/i2c_rtc.hpp>
 #include <lepto/units.h>
 
 

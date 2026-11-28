@@ -18,6 +18,7 @@
 
 #include <bringup/bringup.hpp>
 #include <lepto/string.hpp>
+#include <biwak/output.hpp>
 
 
 /*--- Declaration ----------------------------------------------------------*/

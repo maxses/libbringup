@@ -17,6 +17,10 @@
 
 #include <bringup/bringup.hpp>
 
+#if USE_BIWAK
+   #include <biwak/biwak.hpp>
+#endif
+
 #if ! defined( STM32 )
    #include <termios.h>
    #include <errno.h>

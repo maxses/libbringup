@@ -16,8 +16,8 @@
 
 #include <bringup/tests/biwak/touch.hpp>
 #include <biwak/uart.hpp>
-#include <biwak/touch_calibration.h>
-#include <biwak/touch_tsc2007.h>
+#include <biwak/touch_calibration.hpp>
+#include <biwak/touch_tsc2007.hpp>
 
 
 /*--- Implementation -------------------------------------------------------*/

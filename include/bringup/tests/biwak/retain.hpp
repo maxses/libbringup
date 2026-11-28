@@ -18,7 +18,7 @@
 
 #include <bringup/bringup.hpp>
 #include <biwak/flash_i2c.hpp>
-#include <biwak/retain.h>
+#include <biwak/retain.hpp>
 
 
 /*--- Declaration ----------------------------------------------------------*/

@@ -34,7 +34,7 @@ set(
       include/bringup/tests/libc.hpp
 )
 
-if( USE_BIWAK )
+if( TARGET biwak )
 
    set(
       SOURCES
@@ -96,7 +96,7 @@ if( USE_BIWAK )
 
    endif( USE_HWINFO )
 
-endif( USE_BIWAK )
+endif( TARGET biwak )
 
 
 add_library( 
@@ -111,12 +111,12 @@ target_link_libraries(
    lepto
 )
 
-if( USE_BIWAK )
+if( TARGET biwak )
    target_link_libraries(
       ${PROJECT_NAME}
       biwak
    )
-endif( USE_BIWAK )
+endif( TARGET biwak )
 
 if( USE_HWINFO )
    target_link_libraries(

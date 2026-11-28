@@ -15,7 +15,7 @@
 
 
 #include <bringup/tests/biwak/gdisplay.hpp>
-#include <biwak/gdisplay.h>
+#include <biwak/gdisplay.hpp>
 
 
 /*--- Implementation -------------------------------------------------------*/

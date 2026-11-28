@@ -17,8 +17,8 @@
 
 
 #include <bringup/bringup.hpp>
-#include <biwak/gdisplay.h>
-#include <biwak/touch.h>
+#include <biwak/gdisplay.hpp>
+#include <biwak/touch.hpp>
 
 
 /*--- Declaration ----------------------------------------------------------*/

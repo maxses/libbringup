@@ -20,7 +20,7 @@
 #define LEPTO_LOG_DEBUG 1
 
 #include <bringup/tests/biwak/eeprom.hpp>
-#include <biwak/flash.h>
+#include <biwak/flash.hpp>
 #include <lepto/print.h>
 
 

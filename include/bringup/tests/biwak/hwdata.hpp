@@ -19,7 +19,7 @@
 
 #define CONFIG_VAGUS_HWINFO_V6
 #include <bringup/bringup.hpp>
-#include <biwak/retain.h>
+#include <biwak/retain.hpp>
 
 
 /*--- Declaration ----------------------------------------------------------*/

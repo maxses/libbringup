@@ -19,9 +19,9 @@
 
 #include <bringup/tests/biwak/rtc.hpp>
 #include <biwak/rtc.hpp>
-#include <biwak/power.h>
+#include <biwak/power.hpp>
 #include <lepto/units.h>
-#include <biwak/linker_script.h>
+#include <biwak/linker_script.hpp>
 
 
 /*--- Implementation -------------------------------------------------------*/
