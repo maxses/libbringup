@@ -21,7 +21,7 @@
 
 
 #include <bringup/bringup.hpp>
-#include <biwak/flash.h>
+#include <biwak/flash.hpp>
 
 
 /*--- Declaration ----------------------------------------------------------*/

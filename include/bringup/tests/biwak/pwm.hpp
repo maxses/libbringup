@@ -18,7 +18,7 @@
 
 #include <bringup/bringup.hpp>
 #include <biwak/pwm.hpp>
-#include <biwak/barrel_organ.h>
+#include <biwak/barrel_organ.hpp>
 
 
 /*--- Declaration ----------------------------------------------------------*/
