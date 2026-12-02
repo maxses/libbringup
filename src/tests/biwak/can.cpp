@@ -52,7 +52,7 @@ void CTestCan::run()
 
    do{
       lDebug("Loop");
-      pMessage=m_can.m_rxBuffer.frontEntry();
+      pMessage=m_can.rxBuffer().frontEntry();
       if(pMessage)
       {
          printf( "[0x%X]\n", (int)pMessage->getId() );
@@ -70,7 +70,7 @@ void CTestCan::run()
          {
             printf("X\n");
          }
-         m_can.m_rxBuffer.dropFront();
+         m_can.rxBuffer().dropFront();
       }
 
       if( ! finished )
